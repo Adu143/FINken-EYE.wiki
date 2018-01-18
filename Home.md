@@ -7,6 +7,12 @@ Video: http://youtu.be/2YnIMfw6bJY
 
 Paper: http://rpg.ifi.uzh.ch/docs/ICRA14_Forster.pdf
 
+### Build Procedure
+
+#### Dependencies
+
+
+
 #### Disclaimer
 
 This version of SVO has been tested under ROS Indigo with Ubuntu 14.04 LTS on Odroid C0 embedded board. This is research code, any fitness for a particular purpose is disclaimed.
