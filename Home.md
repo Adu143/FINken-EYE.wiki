@@ -9,6 +9,8 @@ Paper: http://rpg.ifi.uzh.ch/docs/ICRA14_Forster.pdf
 
 ### Build Procedure
 
+How to build on ODROID C0 [[SVO in Odroid C0]]
+
 #### Dependencies
 SVO can be used conveniently with ROS (www.ros.org).
 We use two workspaces, one for the plain CMake projects `Sophus`, `Fast` and optionally `g2o` and another workspace for the ROS-Catkin projects `rpg_vikit` and `rpg_svo`. Make sure to clone in the right folder.
