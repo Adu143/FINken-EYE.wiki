@@ -15,7 +15,8 @@ Different vSLAM algorithms employ different ways to achieve the above listed ele
 
 
 Visual Odometry : Odometry is to estimate the sequential changes of sensor positions over time using sensors such as wheel encoder to acquire relative sensor movement. Visual odometry is the techinque that uses camera instead of sensors. 
-					#### vSLAM = VO + global map optimization
+
+					**vSLAM = VO + global map optimization**
 
 The main difference between these two techniques is global map optimization in the mapping. In the VO, the geometric consistency of a map is considered only in a small portion of a map or only relative camera motion is computed without mapping. On the other hand, in the vSLAM, the global geometric consistency of a map is normally considered. Therefore, to build a geometrically consistent map, the global optimization is performed in the recent vSLAM algorithms.
 
@@ -24,6 +25,19 @@ The main difference between these two techniques is global map optimization in t
 Map initialization is done by using a known object.
 Camera motion and 3D positions of feature points are estimated using EKF.
 
-#### Problem : In large environments, the size of a state vector becomes large because the number of feature points is large. In this case, it is difficult to achieve real-time computation.
+**Problem** : In large environments, the size of a state vector becomes large because the number of feature points is large. In this case, it is difficult to achieve real-time computation.
 
 #### PTAM 
+
+In PTAM, the tracking and mapping are split into different threads and are executed in parallel. Main features of PTAM are 
+
+Map initialization is done by the five-point algorithm [28].
+
+Camera poses are estimated from matched feature points between map points and the input image.
+
+3D positions of feature points are estimated by triangulation, and estimated 3D positions are optimized by BA.
+
+The tracking process is recovered by a randomized tree-based searching
+
+PTAM uses BA based approach which is better than EKF based approach of MonoSLAM because it can simply handle more number of points.
+
