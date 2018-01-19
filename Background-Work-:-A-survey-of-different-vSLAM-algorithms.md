@@ -1,0 +1,1 @@
+There are different vSLAM algorithms based on feature extraction, direct methods and for different camera types like monocular, stereo and so on.
