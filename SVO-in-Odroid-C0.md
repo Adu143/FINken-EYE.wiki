@@ -1,5 +1,7 @@
 #Setting up the Odroid to handle SVO
 
+`k`
+
 ##Run the Ubuntu OS on the Odroid.
 
 1. Choose an OS image: The Odroid C0 works best with the Ubuntu image recommended by the manufacturer for ODROID C1. From http://de.eu.odroid.in/ubuntu_14.04lts/ download the image "ubuntu-14.04.3lts-lubuntu-odroid-c1-20151020.img.xz"
