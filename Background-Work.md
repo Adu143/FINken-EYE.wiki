@@ -15,7 +15,7 @@ Different vSLAM algorithms employ different ways to achieve the above listed ele
 
 
 Visual Odometry : Odometry is to estimate the sequential changes of sensor positions over time using sensors such as wheel encoder to acquire relative sensor movement. Visual odometry is the techinque that uses camera instead of sensors. 
-					vSLAM = VO + global map optimization
+					#### vSLAM = VO + global map optimization
 
 The main difference between these two techniques is global map optimization in the mapping. In the VO, the geometric consistency of a map is considered only in a small portion of a map or only relative camera motion is computed without mapping. On the other hand, in the vSLAM, the global geometric consistency of a map is normally considered. Therefore, to build a geometrically consistent map, the global optimization is performed in the recent vSLAM algorithms.
 
