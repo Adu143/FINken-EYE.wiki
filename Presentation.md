@@ -10,7 +10,7 @@ SLAM in FINken
 
 -Camera - hardware and settings
 
--Software
+-Software - Interface with Paparazzi
 
 Results from tests
 
