@@ -1,0 +1,1 @@
+Fast and accurate methods. Fast uses less features but reliable enough to give a proper pose estimation. 
