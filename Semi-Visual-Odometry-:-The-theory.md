@@ -1,0 +1,1 @@
+The proposed Semi-Direct  Visual  Odometry(SVO) algorithm  uses  feature-correspondence;  however,  feature correspondence is an implicit result of direct motion estimation rather than of explicit feature extraction and matching.
