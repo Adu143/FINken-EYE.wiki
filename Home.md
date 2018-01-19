@@ -10,6 +10,7 @@ Paper: http://rpg.ifi.uzh.ch/docs/ICRA14_Forster.pdf
 ### Build Procedure
 
 Hardware description and interfaces with FINken [[Hardware]]
+
 How to build on ODROID C0 [[SVO in Odroid C0]]
 
 #### Dependencies
