@@ -18,3 +18,12 @@ Visual Odometry : Odometry is to estimate the sequential changes of sensor posit
 					vSLAM = VO + global map optimization
 
 The main difference between these two techniques is global map optimization in the mapping. In the VO, the geometric consistency of a map is considered only in a small portion of a map or only relative camera motion is computed without mapping. On the other hand, in the vSLAM, the global geometric consistency of a map is normally considered. Therefore, to build a geometrically consistent map, the global optimization is performed in the recent vSLAM algorithms.
+
+### Feature Based Methods : MonoSLAM & PTAM
+#### MonoSLAM 
+Map initialization is done by using a known object.
+Camera motion and 3D positions of feature points are estimated using EKF.
+
+#### Problem : In large environments, the size of a state vector becomes large because the number of feature points is large. In this case, it is difficult to achieve real-time computation.
+
+#### PTAM 
