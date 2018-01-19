@@ -12,7 +12,7 @@ SLAM in FINken
 
 -Software - Interface with Paparazzi
 
-Results from tests
+Results from tests - SVO parameters
 
 DEMO
 
