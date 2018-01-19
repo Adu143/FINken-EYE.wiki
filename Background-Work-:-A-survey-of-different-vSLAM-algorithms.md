@@ -1,6 +1,6 @@
 There are different vSLAM algorithms based on feature extraction, direct methods and for different camera types like monocular, stereo and so on. This section describes the various methods and approaches used to achieve vSLAM. This also serves as a survey for comparision among different methods so that the user can choose based on the application he is aiming to use vSLAM in and performance requirements and compromises that he/she may have to do.
 
-### Feature Based Methods : MonoSLAM & PTAM
+### Feature Based Methods
 #### 1. MonoSLAM 
 MonoSLAM is considered as a representative method in filter-based vSLAM algorithms. In MonoSLAM, camera motion and 3D structure of an unknown environment are simultaneously estimated using an extended Kalman filter (EKF).MonoSLAM is composed of the following components. 
 * Map initialization is done by using a known object.
@@ -18,6 +18,9 @@ In PTAM, the tracking and mapping are split into different threads and are execu
 
 PTAM uses BA based approach which is better than EKF based approach of MonoSLAM because it can simply handle more number of points.
 
+#### 3. ORB SLAM
+Developed by Raul Mur-Artal et. al, ORB-SLAM is a real-time SLAM library for Monocular, Stereo and RGB-D cameras that computes the camera trajectory and a sparse 3D reconstruction (in the stereo and RGB-D case with true scale). It is able to detect loops and relocalize the camera in real time. In ORB-SLAM, same features are used for all tasks: tracking, mapping, relocalization  and  loop  closing. 
+ 
 ### Direct Methods : DTAM, LSD and SVO 
 
 #### 1. DTAM 
