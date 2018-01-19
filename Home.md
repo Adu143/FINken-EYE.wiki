@@ -7,6 +7,8 @@ Video: http://youtu.be/2YnIMfw6bJY
 
 Paper: http://rpg.ifi.uzh.ch/docs/ICRA14_Forster.pdf
 
+The different vSLAM techniques and their comparison overview can be viewed in [[Background Work]]
+
 ### Build Procedure
 
 Hardware description and interfaces with FINken [[Hardware]]
