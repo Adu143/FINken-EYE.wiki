@@ -12,7 +12,7 @@ The relocalization is required when the tracking is failed due to fast camera mo
 The map generally includes accumulative estimation error according to the distance of camera movement. In order to suppress the error, the global map optimization is normally performed. In this process, the map is refined by considering the consistency of whole map information. When a map is revisited such that a starting region is captured again after some camera movement, reference information that represents the accumulative error from the beginning to the present can be computed. Then, a loop constraint from the reference information is used as a constraint to suppress the error in the global optimization.
 
 Different vSLAM algorithms employ different ways to achieve the above listed elements of the framework.And these different methods are responsible for varied performance, advantages and limitations.
-==========================================================================================================================================================================
+
 
 Visual Odometry : Odometry is to estimate the sequential changes of sensor positions over time using sensors such as wheel encoder to acquire relative sensor movement. Visual odometry is the techinque that uses camera instead of sensors. 
 					vSLAM = VO + global map optimization
