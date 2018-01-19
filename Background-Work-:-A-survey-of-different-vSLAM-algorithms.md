@@ -44,6 +44,44 @@ The tracking process is recovered by a randomized tree-based searching
 
 PTAM uses BA based approach which is better than EKF based approach of MonoSLAM because it can simply handle more number of points.
 
+Direct Methods : DTAM, LSD and SVO 
+
+DTAM : The tracking is done by comparing the input image with synthetic view images generated from the reconstructed map. This is simply equivalent to registration between an image and the 3D model of a map and is efficiently implemented on GPU in DTAM. DTAM is composed of the following three components.
+
+    Map initialization is done by the stereo measurement.
+
+    Camera motion is estimated by synthetic view generation from the reconstructed map.
+
+    Depth information is estimated for every pixels by using multi-baseline stereo, and then, it is optimized by considering space continuity.
+
+LSD : In this method, reconstruction targets are limited to areas which have intensity gradient compared to DTAM which reconstructs full areas. This means that it ignores textureless areas because it is difficult to estimate accurate depth information from images. In the mapping, random values are first set as initial depth values for each pixels, and then, these values are optimized based on photometric consistency. Since this method does not consider the geometric consistency of the whole map, this method is called visual odometry.
+
+LSD-SLAM is composed of the following four components.
+
+    Random values are set as an initial depth value for each pixel.
+
+    Camera motion is estimated by synthetic view generation from the reconstructed map.
+
+    Reconstructed areas are limited to high-intensity gradient areas.
+
+    7 DoF pose-graph optimization is employed to obtain geometrically consistent map.
+
+SVO : Forster et al. proposed semi-direct VO (SVO) [51]. Although the tracking is done by feature point matching, the mapping is done by the direct method. In contrast to feature-based methods, camera motion is estimated by minimizing photometric errors surrounding feature points. 
+
+Stereo vs Monocular Cameras
+By using RGB-D cameras, 3D structure of the environment with its texture information can be obtained directly. In addition, in contrast to monocular vSLAM algorithms, the scale of the coordinate system is known because 3D structure can be acquired in the metric space.
+
+
+Comparison Table : 
+
+
+Parameters that affect performance :
+Rotation 
+Map Initialisation
+Estimating intrinsic camera parameters
+Rolling shutter distortion
+Scale Ambiguity
+
 
 ***
 
