@@ -17,3 +17,9 @@ Results from tests - SVO parameters
 DEMO
 
 Future work
+
+
+
+For result evaluation 
+RUN WITH TUM DATASET and compare with LSD and ORB
+
