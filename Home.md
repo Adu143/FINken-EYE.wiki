@@ -54,7 +54,7 @@ To simplify installation we provide a CMake package that contains the fast detec
 Only required if you want to run bundle adjustment. It is not necessary for visual odometry. In fact, we don't run it on our MAVs.
 g2o requires the following system dependencies: `cmake, libeigen3-dev, libsuitesparse-dev, libqt4-dev, qt4-qmake, libqglviewer-qt4-dev`, install them with `apt-get`
     
-I suggest an out-of-source build of g2o:
+We suggest an out-of-source build of g2o:
 
     cd workspace
     git clone https://github.com/RainerKuemmerle/g2o.git
@@ -79,9 +79,7 @@ vikit is a catkin project, therefore, download it into your catkin workspace sou
 
 Sometimes `cmake-modules` is missing (required for including Eigen in ROS Indigo):
 
-    sudo apt-get install ros-hydro-cmake-modules
-
-(replace `hydro` with your distribution).
+    sudo apt-get install ros-indigo-cmake-modules
 
 #### SVO
 
@@ -118,18 +116,3 @@ This project is based on the rpg_svo developed by Forster et. al and we are usin
       year = {2014}
     }
 
-
-The source code used is released under a GPLv3 licence. 
-    
-#### Code Documentation
-
-The API is documented here: http://uzh-rpg.github.io/rpg_svo/doc/
-
-#### Instructions
-
-See the Wiki for more instructions. https://github.com/uzh-rpg/rpg_svo/wiki
-
-#### Contributing
-
-You are very welcome to contribute to SVO by opening a pull request via Github.
-I try to follow the ROS C++ style guide http://wiki.ros.org/CppStyleGuide
