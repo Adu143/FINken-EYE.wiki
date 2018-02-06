@@ -17,10 +17,10 @@ Type the following code in a text editor or save it in a file and verify the cor
     #! /usr/bin/env python3
      import sys
      import time
-from time import strftime
-import datetime
-import serial
-try:
+     from time import strftime
+     import datetime
+     import serial
+    try:
     ser = serial.Serial(
               
         port='/dev/ttyAMA0',
@@ -32,12 +32,12 @@ try:
         )
     print "Connected to " + str(ser.port)
     print "Baud rate is " + str(ser.baudrate)
-except:
+    except:
     print "Failed to open serial port..."
     sys.exit(1)
           
       
-while True:
+    while True:
     print "Listening to serial port for incoming data..."
     data = ser.readline()
     
@@ -45,8 +45,8 @@ while True:
         print "Received data is " + str(data)
     else:
         print "No data found. Timeout reached. Trying again..."
-ser.close()
-print "Closed Serial port. Program terminates..."
+    ser.close()
+    print "Closed Serial port. Program terminates..."
 
 Run the python file
 python fileName.py
