@@ -39,6 +39,7 @@ All the messages must have the following structure, Example:
     D PPRZ_CHECKSUM_A (sum[B->C])
     E PPRZ_CHECKSUM_B (sum[ck_a])
 
+https://github.com/paparazzi/pprzlink/tree/hacl-c
 http://wiki.paparazziuav.org/wiki/Messages_Format
 
 
@@ -46,44 +47,37 @@ http://wiki.paparazziuav.org/wiki/Messages_Format
 
 It is defined in ivy.py. There is also a serial version of the interface in serial.py. https://github.com/paparazzi/pprzlink/blob/hacl-c/lib/v1.0/python/pprzlink/serial.py
 
-Ivy Message Call Sequence
+Bind callback to Ivy messages matching regex (without any extra parsing)
 
-Add Libraries to the Search Path
+Parameters:	
+callback: function called on new message with agent, message, from as params
+regex: regular expression for matching message
+
+    bind_raw(callback, regex='(.*)')
+
+Parse an Ivy message into a PprzMessage. :param callback: function to call with ac_id and parsed PprzMessage as params :param ivy_msg: Ivy message string to parse into PprzMessage.
+
+    static parse_pprz_msg(callback, ivy_msg)
+
+Send a message
+
+msg: PprzMessage or simple string
+ac_id – Needed if sending a PprzMessage of telemetry msg_class.
+
+Returns: Number of clients the message sent to, None if msg was invalid
+
+    send(msg, ac_id=None)
 
 
+Send a PprzMessage of datalink msg_class embedded in RAW_DATALINK message
 
-    sudo apt-get install python-serial
+Parameters:	msg – PprzMessage
 
-    # if PAPARAZZI_SRC not set, then assume the tree containing this file is a reasonable substitute
-    PPRZ_SRC = getenv("PAPARAZZI_SRC", path.normpath(path.join(path.dirname(path.abspath(__file__)),      '~/paparazzi/')))
+Returns:	Number of clients the message sent to, None if msg was invalid
 
-    sys.path.append(PPRZ_SRC + "/sw/ext/pprzlink/lib/v1.0/python")
+     send_raw_datalink(msg)
 
-    from pprzlink.ivy  import IvyMessagesInterface
-    from pprzlink.message   import PprzMessage
-    ...
-Create an Interface Instance
-
-    ivy_interface = IvyMessagesInterface("FlyingRobotCommander", start_ivy=False)
-    ...
-Subscribe to a Set of Messages
-
-    ivy_interface.subscribe(callback_aircraft_messages)
-    ...
-Start the Interface
-
-    ivy_interface.start()
-    ...
-Send Messages
-
-    # Main Loop
-    ivy_interface.send(msg)
-    ivy_interface.send_raw_datalink(msg)
-    ...
-Stop the Interface
-  
-    ivy_interface.shutdown()
-    ...
+http://pprzlink.readthedocs.io/en/latest/python/ivy.html
 
 There is an example in the following link to see how the PprzMessage works.
 https://github.com/Adu143/SVO/blob/master/serial_send_paparazzi.py
