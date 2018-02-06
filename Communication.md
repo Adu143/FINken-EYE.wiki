@@ -15,8 +15,8 @@ PySerial is a library that allows you to send commands, strings and information 
 Type the following code in a text editor or save it in a file and verify the corresponding tty.
 
     #! /usr/bin/env python3
-import sys
-import time
+     import sys
+     import time
 from time import strftime
 import datetime
 import serial
