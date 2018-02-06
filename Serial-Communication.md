@@ -7,7 +7,7 @@ Usually in Linux the serial devices names are:
 /dev/ttys0 - First native serial port
 /dev/ttys0 - Second native serial port
 
-PySerial is a library that allows you to send commands, strings and information varied by Serial. Using this library is the simplest way we have to send the data. (https://pypi.python.org/pypi/pyserial)
+PySerial (https://pypi.python.org/pypi/pyserial) is a library that allows you to send commands, strings and information varied by Serial. Using this library is the simplest way we have to send the data. 
 
     sudo apt-get install python-serial
 
@@ -71,5 +71,4 @@ All the messages send from Odroid to paparazzi must have in a Paparazzi "PPRZ" s
       . DATA (messages.xml)
     D PPRZ_CHECKSUM_A (sum[B->C])
     E PPRZ_CHECKSUM_B (sum[ck_a])
-
 
