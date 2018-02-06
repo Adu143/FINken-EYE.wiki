@@ -42,9 +42,9 @@ All the messages must have the following structure, Example:
 http://wiki.paparazziuav.org/wiki/Messages_Format
 
 
-PprzMessage 
+#### PprzMessage 
 
-It is defined in ivy.py. There is also a serial version of the interface in serial.py.
+It is defined in ivy.py. There is also a serial version of the interface in "serial.py":https://github.com/paparazzi/pprzlink/blob/hacl-c/lib/v1.0/python/pprzlink/serial.py
 
 Ivy Message Call Sequence
 
