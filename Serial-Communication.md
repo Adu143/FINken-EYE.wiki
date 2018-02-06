@@ -7,7 +7,7 @@ Usually in Linux the serial devices names are:
 /dev/ttys0 - First native serial port
 /dev/ttys0 - Second native serial port
 
-PySerial is a library that allows you to send commands, strings and information varied by Serial. Using this library is the simplest way we have to send the data.
+PySerial is a library that allows you to send commands, strings and information varied by Serial. Using this library is the simplest way we have to send the data. (https://pypi.python.org/pypi/pyserial)
 
     sudo apt-get install python-serial
 
@@ -60,3 +60,16 @@ If everything is working fine, you will see the data coming from Odroid.
 It is possible to configure Paparazzi in order to receive data from USB-Serial
 You can send telemetry data, ADC data, GPIOs states
 All the messages send from Odroid to paparazzi must have in a Paparazzi "PPRZ" standard message, Example:
+
+    PPRZ-message: ABCxxxxxxxDE
+    A PPRZ_STX (0x99)
+    B LENGTH (PPRZ_STX->PPRZ_CHECKSUM_B)
+    C PPRZ_DATA
+      0 SENDER_ID
+      1 MSG_ID
+      2 MSG_PAYLOAD
+      . DATA (messages.xml)
+    D PPRZ_CHECKSUM_A (sum[B->C])
+    E PPRZ_CHECKSUM_B (sum[ck_a])
+
+
