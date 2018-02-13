@@ -1,5 +1,5 @@
-SVO
-===
+FINken eYe - SVO implemented in FINken Copters
+=====================
 
 This code implements a semi-direct monocular visual odometry pipeline.
 
