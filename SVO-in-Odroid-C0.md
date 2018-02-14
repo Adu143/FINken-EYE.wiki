@@ -6,13 +6,20 @@
 
 2. You can check the integrity of the file by generating a md5sum value with md5sum command in Linux. Compare this value with the content in the file with extension .md5sum available on the image download link.
 
-3. Uncompress the .xz file: For Linux, **unxz** is recomended since other tools could damage the binary data.
+3. Uncompress the .xz file: For Linux, **unxz** is recommended since other tools could damage the binary data.
 
-4. Choose the storage media: The Odroid can use eMMC or MicroSD. We use a MicroSD. A complete compatibility list is still not available, but we have succesfully tried Kingston(tm) Class 10 UHS-1, and Samsumg (tm) EVO UHS-1 cards. Also, Sandisk(tm) is recomended by the manufacturer. 
+4. Choose the storage media: The Odroid can use eMMC or MicroSD. We use a MicroSD. A complete compatibility list is still not available, but we have successfully tried Kingston(tm) Class 10 UHS-1, and Samsung (tm) EVO UHS-1 cards. Also, Sandisk(tm) is recommended by the manufacturer. 
 
 UHS-1 SD models can be used, which are about 2 times faster than a normal class 10 cards. Check if your card has the UHS-1 logo and refer to step 7 after flashing.
 
-5. 
+5. Flash the image to the card: First, unmount the empty SD card. You can find its name by using the first of the following lines: 
+
+`sudo fdisk -l`
+`sudo umount /dev/mmcblk0`
+
+Use the 'dd' tool in Ubuntu. if is the input file, which in our case will be the image and 'of' is the SD card. A block size (bs) of 4M seems to work fine for us.
+
+`sudosd-card-copy.img51020.img of=/dev/mmcblk0 bs=4M`
 
 6.
 
