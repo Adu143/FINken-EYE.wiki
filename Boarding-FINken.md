@@ -25,6 +25,7 @@ For Schematics go to [ODROID C0](http://www.hardkernel.com/main/products/prdt_in
 * The height sensor is now mounted on the bottom of the cage.
 * Check the prototype in the lab to better visualize this changes.
 
+
 ![Johny](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.0-9/27971850_10156280685575625_1169299221551170669_n.jpg?oh=0e37d2945bfd624fea17f22229323d24&oe=5B1BD00F)
 
 ![finkeno](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.0-9/27858813_10156280685655625_4741424966438321943_n.jpg?oh=2416f2b386ad8761a04064f52f3b3670&oe=5ADA52CF)
