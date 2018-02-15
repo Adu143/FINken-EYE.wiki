@@ -7,6 +7,11 @@ Video demonstration: Coming soon.
 
 ## 1. Objectives
 
+To build a hardware setup on the FINken copter to acquire and process camera vision.
+Research and test existing vSLAM algorithms and use the best out of them on  the hardware. 
+Evaluate the vSLAM algorithm for pose estimation and localization of the Finken quadcopter.
+
+
 This project implements a semi-direct monocular visual odometry pipeline on FINken copters.
 
 ## 2. Related Work
@@ -15,23 +20,33 @@ The different vSLAM techniques and their comparison overview can be viewed in [[
 
 Paper: http://rpg.ifi.uzh.ch/docs/ICRA14_Forster.pdf
 
-## 3. FINken eYe: Description
+## 3. FINken eYe: Technical Details
 
-Hardware description and interfaces with FINken: [[Hardware]]
+The Body: [Hardware] and interfaces with FINken.
 
-Software pipeline: 
+The Mind: [Software Pipeline] and interface with the ground station `nest1` and flight control.
 
 ## 4. FINken eYe: Implementation
 
-How to build on ODROID C0 [[SVO in Odroid C0]]
+Circuit Diagram
 
-## 5. Conclusions, Recommendations and Future Work
+[Set up Odroid
 
-Please see: []
+[Compiling
+
+[Running
+
+[Interface with pap
+
+## 5. Test Results
+
+Add some results
+
+## 6. Conclusions, Recommendations and Future Work
+
+Please see: [Future Work]
 
 ***
-
-
 ### Disclaimer
 
 This version of SVO has been tested under ROS Indigo with Ubuntu 14.04 LTS on Odroid C0 embedded board. This is research code, any fitness for a particular purpose is disclaimed.
