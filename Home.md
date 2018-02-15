@@ -1,6 +1,6 @@
 ![finkeneye](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.0-9/27867829_10156280685570625_1935328121628611094_n.jpg?oh=21b2ce771dc1f2bf95c99bb7d0e23301&oe=5B0AFE3E)
 
-# SVO onboard the FINken Copters
+# FINken eYe - SVO onboard the FINken Copters
 
 This project implements a semi-direct monocular visual odometry pipeline onboard the FINken copters from the [SwarmLab](http://www.is.ovgu.de/SwarmLab.html) at The Otto-von-Guericke University Magdeburg.
 
