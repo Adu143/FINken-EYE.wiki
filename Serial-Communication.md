@@ -1,3 +1,9 @@
+#### UART
+
+In the UART communication there is two devices (odroid and paparazzi) transmitting and receiving data and goes through two independent lines which are TX transmission and RX reception, figure below illustrates the communication model.
+
+![](https://cdn.mikroe.com/blog/2016/09/uart_bus.jpg)
+
 #### Odroid
 
 In this method Odroid sends a data through the serial port (UART, tx and rx pins) and it waits for the same data to be echoed back by the other device, the receive data is pint on the screen, in case that is not received you will see the message "No data found. Timeout reached. Trying again…"
