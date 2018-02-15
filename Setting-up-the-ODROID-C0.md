@@ -1,4 +1,4 @@
-# Setting up the Odroid for SVO
+# Setting up the ODROID C0 for SVO
 
 To run SVO, we use ROS Indigo on Ubuntu 14.04. For building, a swap file or partition of at least 100 MB is essential. Following are detailed steps to set this up. If you have this setup already, you can skip to the [[Building SVO with ROS  on ODROID C0]] page after reading the following remark.
 
