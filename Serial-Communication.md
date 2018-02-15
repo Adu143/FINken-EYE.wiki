@@ -88,6 +88,6 @@ http://pprzlink.readthedocs.io/en/latest/python/ivy.html
 There is an example in the following link to see how the PprzMessage works.
 https://github.com/Adu143/SVO/blob/master/serial_send_paparazzi.py
 
-Additionally, there is another file in the ros package (scommunication) called encoder.py which is not completely finished but it is designed according to the requirements to implement the communication.
+Additionally, there is another file in the ros package (scommunication) called encoder.py which is not completely finished but it is designed according to the requirements to implement the communication and also it could work as a guide to develop future communications.
 
 https://github.com/Adu143/FINken-EYE/blob/master/scommunication/encoder.py
