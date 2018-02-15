@@ -1,6 +1,6 @@
 # Running SVO on our System
 
-If you have successfully cloned the prototype card, skip to the last section.
+If you have successfully cloned the prototype card, skip to the [last section](https://github.com/Adu143/SVO/wiki/Running#run-using-our-scripts).
 
 ## Install usb_cam
 
