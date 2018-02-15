@@ -77,4 +77,4 @@ sudo vim /etc/fstab
 sudo swapon ~/swap
 ```
 
-You can check if it is activated by using `htop`. The swap can be turned off after building using `swapoff`. Running SVO does not make much use of it.  
+You can check if it is activated by using `htop`. The swap can be turned off after building using `sudo swapoff ~/swap`. Running SVO does not make much use of it.  
