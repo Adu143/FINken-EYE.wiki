@@ -1,4 +1,4 @@
-### Conclusions, Recommendations and Future Work
+## Conclusions, Recommendations and Future Work
 
 * After testing several SLAM algorithms on our hardware, we can safely say that SVO is the most stable for our application and resources to run both on data sets and live. (C)
 
@@ -14,5 +14,5 @@
 
 * After more prototypes are built in the lab, it is recomended that the hostnames of the boards be changed to avoid confusion on the network. (R)
 
-
+![finkeneye](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.0-9/27867829_10156280685570625_1935328121628611094_n.jpg?oh=21b2ce771dc1f2bf95c99bb7d0e23301&oe=5B0AFE3E)
 
