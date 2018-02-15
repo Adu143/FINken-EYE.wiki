@@ -1,4 +1,4 @@
-## IMPORTANT: 
+### IMPORTANT: 
 
 * There are only two USB ports on the board, so it is difficult to have all the necessary peripherals connected together with a mouse and keyboard. We have tried using hubs but the camera does not send clean image when connected to the hub together with some other peripheral. 
 * The best way to build a fully working prototype is to first have a MicroSD card which boots on the system before doing any permanent connections. The network connection should be set up after the first boot so you are able to ssh to the board wirelessly for further setup. You could set this up by connecting the WiFi module to one of the USBs and either by using an HDMI display and populating the other USB port to use a mouse and keyboard with a USB 2.0 or lower hub or by soldering pins to the UART and connecting using one of the USB to UART probes available at our lab. 
