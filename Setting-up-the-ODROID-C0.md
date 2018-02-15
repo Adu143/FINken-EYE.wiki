@@ -49,7 +49,7 @@ sudo umount /dev/mmcblk0
 # setenv disableuhs "disableuhs"
 ```
 
-8. It is recommended to set up the network connection after the first boot so you are able to ssh to the board wirelessly for further setup. You could achieve this either by using an HDMI display and populating the USB ports on the board to use a mouse and keyboard or by populating the UART and connecting using one of the USB to UART probes available at our lab. Access the board with:
+8. It is recommended to set up the network connection after the first boot so you are able to ssh to the board wirelessly for further setup. You could achieve this by connecting the WiFi module to one of the USBs and either by using an HDMI display and populating the other USB port to use a mouse and keyboard with a USB 2.0 or lower hub or by soldering pins to the UART and connecting using one of the USB to UART probes available at our lab. Afterwards, access the board with:
 ```
 ssh odroid@odroid
 #password: odroid
