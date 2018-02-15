@@ -1,1 +1,0 @@
-SLAM based on visual odometry and global map optimisation
