@@ -1,5 +1,10 @@
 FINken eYe - SVO in FINken Copters
 ==================================
+
+Refer to our presentation slides for a quick summary of the project: https://www.slideshare.net/MichaelMera/finken-eye-visual-slambased-position-estimation
+
+Video demonstration: Coming soon.
+
 ## 1. Objectives
 
 This project implements a semi-direct monocular visual odometry pipeline on FINken copters.
