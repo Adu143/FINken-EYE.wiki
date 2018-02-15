@@ -1,9 +1,8 @@
 FINken eYe - SVO in FINken Copters
 ==================================
+## 1. Objectives
 
 This project implements a semi-direct monocular visual odometry pipeline on FINken copters.
-
-## 1. Objectives
 
 ## 2. Related Work
 
@@ -21,11 +20,11 @@ How to build on ODROID C0 [[SVO in Odroid C0]]
 
 ## 5. Conclusions, Recommendations and Future Work
 
-#### Disclaimer
+### Disclaimer
 
 This version of SVO has been tested under ROS Indigo with Ubuntu 14.04 LTS on Odroid C0 embedded board. This is research code, any fitness for a particular purpose is disclaimed.
 
-#### Citations
+### Citations
 
 This project is based on the rpg_svo developed by Forster et. al and we are using it purely for academic purposes. For the latest updates and code please refer to https://github.com/uzh-rpg/rpg_svo:
 
@@ -35,5 +34,9 @@ This project is based on the rpg_svo developed by Forster et. al and we are usin
       booktitle = {IEEE International Conference on Robotics and Automation (ICRA)},
       year = {2014}
     }
+
+### Acknowledgements
+
+We thank Dr. Christoph Steup and Prof. Dr. Sanaz Mostaghim for all the advise and support, it was key to the successful completion of our project. We also thank all the staff in the SwarmLab for precisely setting up the equipment and materials required for our work.
 
 --------For any questions or comments: michael at meracontractors dot com or throught the repository--------
