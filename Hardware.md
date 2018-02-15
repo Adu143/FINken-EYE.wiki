@@ -2,6 +2,8 @@
 
 Follow this [link](https://www.slideshare.net/MichaelMera/finken-eye-visual-slambased-position-estimation-bill-of-materials) to the bill of materials of the first prototype. These are the specifications of our onboard system components:
 
+![finken](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.0-9/27858813_10156280685655625_4741424966438321943_n.jpg?oh=2416f2b386ad8761a04064f52f3b3670&oe=5ADA52CF)
+
 ### The Brain: [ODROID C0](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G145326484280)
 
 We chose this board for its good computational power related to the weight and size.
