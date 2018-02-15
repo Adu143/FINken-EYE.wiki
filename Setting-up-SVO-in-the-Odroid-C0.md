@@ -143,9 +143,7 @@ vikit is a catkin project, therefore, download it into your catkin workspace sou
 
 Sometimes `cmake-modules` is missing (required for including Eigen in ROS Indigo):
 
-    sudo apt-get install ros-hydro-cmake-modules
-
-(replace `hydro` with your distribution).
+    sudo apt-get install ros-indigo-cmake-modules
 
 #### SVO
 
@@ -161,7 +159,7 @@ If you installed g2o in `$HOME/installdir`, you can tell find_package by setting
 
     export G2O_ROOT=$HOME/installdir
 
-Finally, build:
+Finally, build. Make sure the `swap` is on.
 
     catkin_make
     
