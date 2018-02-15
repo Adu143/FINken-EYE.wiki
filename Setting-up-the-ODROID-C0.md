@@ -1,4 +1,4 @@
-# Setting up the ODROID C0 for SVO
+# Booting the ODROID C0
 
 REMARK: The best way to boot and run the algorithm on the ODROID the way we have done it would be to clone our prototype MicroSD card. We have tried several times cloning it using the `dd` tool, but there has always been some type of corruption. If you find a way to successfully clone the prototype card and it boots successfully, then just skip to the Running the Scripts section of the [[Running]] page.
 
@@ -84,4 +84,6 @@ sudo vim /etc/fstab
 sudo swapon ~/swap
 ```
 
-You can check if it is activated by using `htop`. The swap can be turned off after building using `sudo swapoff ~/swap`. Running SVO does not make much use of it.  
+You can check if it is activated by using `htop`. The swap can be turned off after building using `sudo swapoff ~/swap`. Running SVO does not make much use of it.
+
+![finkeneye](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.0-9/27867829_10156280685570625_1935328121628611094_n.jpg?oh=21b2ce771dc1f2bf95c99bb7d0e23301&oe=5B0AFE3E)
