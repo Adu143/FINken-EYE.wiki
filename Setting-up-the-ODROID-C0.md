@@ -1,5 +1,7 @@
 # Setting up the ODROID C0 for SVO
 
+REMARK: The best way to boot and run the algorithm on the ODROID the way we have done it would be to clone our prototype MicroSD card. We have tried several times cloning it using the `dd` tool, but there has always been some type of corruption. If you find a way to successfully clone the prototype card and it boots successfully, then just skip to the Running the Scripts section of the [[Running]] page.
+
 To run SVO, we use ROS Indigo on Ubuntu 14.04. For building, a swap file or partition of at least 100 MB is essential. Following are detailed steps to set this up. If you have this setup already, you can skip to the [[Building SVO with ROS on ODROID C0]] page after reading the following remark.
 
 IMPORTANT: The ODROID for now is running with no RTC battery, which means the current date and time will not be up-to-date after disconnecting the system from the power source. This could cause some issues especially when connecting to the internet and local network. To fix this, update the current time after boot with:
