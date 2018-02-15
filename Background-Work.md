@@ -11,7 +11,7 @@ The distinctive components of vSLAM are :
 • Relocalisation
 • Global map optimisation
 
-    To start vSLAM, it is vital to define a certain coordinate system for camera pose estimation and 3D reconstruction in previously unknown environment.Therefore,in the initialization, the global coordinate system should first be defined, and apart of the environment is reconstructed as an initial map in the global coordinate system [2]. Followed by initialization, camera pose is estimated by continuous tracking and mapping. Tracking involves reconstructing the map in the image to estimate the camera pose of the image with respect to the map. To achieve this, 2D–3D associations between the image and the map are first made from feature matching from the image. Camera pose is then computed from the correspondences by solving the Perspective-n-Point (PnP) problem. 
+To start vSLAM, it is vital to define a certain coordinate system for camera pose estimation and 3D reconstruction in previously unknown environment.Therefore,in the initialization, the global coordinate system should first be defined, and apart of the environment is reconstructed as an initial map in the global coordinate system [2]. Followed by initialization, camera pose is estimated by continuous tracking and mapping. Tracking involves reconstructing the map in the image to estimate the camera pose of the image with respect to the map. To achieve this, 2D–3D associations between the image and the map are first made from feature matching from the image. Camera pose is then computed from the correspondences by solving the Perspective-n-Point (PnP) problem. 
 
 The re-localization is useful when the tracking is failed due to fast camera motion or disturbances[2]. In this case, it is necessary to compute the camera pose with respect to the map again. This process is called “re-localization.” This feature addresses the’kidnapped robot’ problems usually common in robotic systems.
 
@@ -20,7 +20,7 @@ captured again after some camera movement, reference information that represents
 
 Different vSLAM algorithms employ different ways to achieve the above listed elements of the framework. And these different methods are responsible for varied performance, advantages and limitations.
 
-#2.2 Parameters that affect vSLAM performance. 
+# Parameters that affect vSLAM performance 
 
 There are certain parameters that when optimized give the best performance for a given environment. Having these parameters properly calibrated is very essential fora vSLAM system to get the best out of it. We list down a few parameters and take a look at their impact.•Rotation : Disparities are not captured when the pure rotational motion happens.To solve this, either different projection models should be used or 3D point representation should be changed based on the type of camera motion. This is not a problem with stereo cameras.
 
