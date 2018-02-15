@@ -8,6 +8,7 @@ IMPORTANT: The ODROID for now is running with no RTC battery, which means the cu
 sudo date NNDDHHMMYYYY
 # Where (N) is Month, (D)ay, (H)our, (M)inute and (Y)ear.
 ```
+
 * A time update from a server is possible with packages such as 'rdate' and 'ntp'. A time server from our lab will be soon available. Refer to this link for setup instructions if this method is desired. https://unix.stackexchange.com/questions/79112/how-do-i-set-time-and-date-from-the-internet . We think that installing an RTC battery would be best for keeping the system time in sync with the hardware time. For now, updating at boot works fine.
 
 ## Run the Ubuntu OS on the Odroid.
@@ -23,6 +24,7 @@ sudo date NNDDHHMMYYYY
    * UHS-1 SD models can be used, which are about 2 times faster than a normal class 10 cards. Check if your card has the UHS-1 logo and refer to step 7 after flashing.
 
 5. Flash the image to the card: First, unmount the empty SD card. You can find its name by using the first of the following lines: 
+
 ```
 sudo fdisk -l
 sudo umount /dev/mmcblk0
@@ -51,11 +53,13 @@ sudo umount /dev/mmcblk0
 
 2. After the set-up is done, the base installation should suffice since the GUI tools 'rqt' and 'rviz' would only be used on the monitoring system to visualize results. 
   * NOTE: rqt could be used for visualization locally as it is not recommended to run rviz on most ARM-based CPUs. In the case of our ODROID it does not work well.
+
 ```
 sudo apt-get update
 sudo apt-get install ros-indigo-ros-base
 ```
-3. After ROS is installed, you need to initialize rosdep and setup the environment. Follow the instructions also provided in this links http://wiki.ros.org/indigo/Installation/UbuntuARM and refer to the tutorials provided there for further help with ROS. 
+
+3. After ROS is installed, you need to initialize 'rosdep' and setup the environment. Follow the instructions also provided in this links http://wiki.ros.org/indigo/Installation/UbuntuARM and refer to the tutorials provided there for further help with ROS. 
 
 ## Creating a Swap FIle:
 
@@ -63,15 +67,101 @@ The RAM memory available on the ODROID is not enough to compile the packages nec
 ```
 sudo dd if=/dev/zero of=~/swap bs=1024 count=100000
 sudo mkswap ~/swap
+
 #You will get a UUID number. Copy this ID and paste it on the next file
 #in this format: UUID=824bfe4f-72f4-4a77-80c5-0f365b1913b1 none            swap    sw              0       0
 #replacing with your UUID.
 #This helps for a more robust way to name devices which will persist after shutdown.
+
+```
 sudo vim /etc/fstab
 sudo swapon ~/swap
 ```
+
 You can check if it is activated by using 'htop'. The swap can be turned off after building using 'swapoff'. Running SVO does not make much use of it.
 
-##Building SVO
+## Building SVO
 
-TO build SVO we require two different workspaces, one for 'catkin_make' and one for pure 'make'. The following dependencies are required: 
+To build SVO we require two different workspaces, one for plain 'Cmake' projects `Sophus`, `Fast` and optionally `g2o` (which we do not use) and one for 'catkin_make' projects `rpg_vikit` and `rpg_svo`. Make sure to clone in the right folder. 
+
+* For the full instructions and to read the author's papers. please refer to https://github.com/uzh-rpg/rpg_svo
+
+#### Sophus - Lie groups
+
+Sophus by Hauke Strasdat implements Lie groups that we need to describe rigid body transformations. Checkout in your workspace for plain CMake projects.
+
+    cd workspace
+    git clone https://github.com/strasdat/Sophus.git
+    cd Sophus
+    git checkout a621ff
+    mkdir build
+    cd build
+    cmake ..
+    make
+
+You don't need to install the library since `cmake ..` writes the package location to `~/.cmake/packages/` where CMake can later find it.
+
+#### Fast - Corner Detector
+
+The Fast detector by Edward Rosten is used to detect corners.
+To simplify installation we provide a CMake package that contains the fast detector from the libCVD library (http://www.edwardrosten.com/cvd/).
+
+    cd workspace
+    git clone https://github.com/uzh-rpg/fast.git
+    cd fast
+    mkdir build
+    cd build
+    cmake ..
+    make
+
+#### g2o - General Graph Optimization _OPTIONAL_
+
+Only required if you want to run bundle adjustment. It is not necessary for visual odometry. In fact, we don't run it on our MAVs.
+g2o requires the following system dependencies: `cmake, libeigen3-dev, libsuitesparse-dev, libqt4-dev, qt4-qmake, libqglviewer-qt4-dev`, install them with `apt-get`
+    
+I suggest an out-of-source build of g2o:
+
+    cd workspace
+    git clone https://github.com/RainerKuemmerle/g2o.git
+    cd g2o
+    mkdir build
+    cd build
+    cmake ..
+    make
+    sudo make install
+
+If you don't want to make a system install, then you can replace the cmake command with `cmake .. -DCMAKE_INSTALL_PREFIX:PATH=$HOME/installdir` 
+
+#### vikit - Some useful tools that we need
+
+vikit for contains camera models, some math and interpolation functions that SVO needs.
+vikit is a catkin project, therefore, download it into your catkin workspace source folder.
+
+    cd catkin_ws/src
+    git clone https://github.com/uzh-rpg/rpg_vikit.git
+
+#### ROS dependencies
+
+Sometimes `cmake-modules` is missing (required for including Eigen in ROS Indigo):
+
+    sudo apt-get install ros-hydro-cmake-modules
+
+(replace `hydro` with your distribution).
+
+#### SVO
+
+Now we are ready to build SVO.
+Clone it into your catkin workspace
+
+    cd catkin_ws/src
+    git clone https://github.com/uzh-rpg/rpg_svo.git
+
+If you installed g2o then set `HAVE_G2O` in `svo/CMakeLists.txt` to TRUE.
+
+If you installed g2o in `$HOME/installdir`, you can tell find_package by setting the environment variable `G2O_ROOT`
+
+    export G2O_ROOT=$HOME/installdir
+
+Finally, build:
+
+    catkin_make
