@@ -95,3 +95,5 @@ For this build to work on our system, we need to take the following four aspects
 `catkin_make -j1 --force-cmake`
 
 NOTE: The processor and RAM chips will get hot. It is recommended to compile using a stable power source as opposed to a battery and if possible use a fan to cool the system down.
+
+![finkeneye](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.0-9/27867829_10156280685570625_1935328121628611094_n.jpg?oh=21b2ce771dc1f2bf95c99bb7d0e23301&oe=5B0AFE3E)
