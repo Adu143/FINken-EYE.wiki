@@ -3,17 +3,23 @@ FINken eYe - SVO in FINken Copters
 
 This project implements a semi-direct monocular visual odometry pipeline on FINken copters.
 
+## 1. Objectives
 
+## 2. Related Work
 
 Paper: http://rpg.ifi.uzh.ch/docs/ICRA14_Forster.pdf
 
 The different vSLAM techniques and their comparison overview can be viewed in [[Background Work]]
 
-### Build Procedure
+## 3. FINken eYe
 
 Hardware description and interfaces with FINken [[Hardware]]
 
 How to build on ODROID C0 [[SVO in Odroid C0]]
+
+## 4. Running FINken eYe
+
+## 5. Conclusions, Recommendations and Future Work
 
 #### Disclaimer
 
@@ -30,3 +36,4 @@ This project is based on the rpg_svo developed by Forster et. al and we are usin
       year = {2014}
     }
 
+--------For any questions or comments: michael at meracontractors dot com or throught the repository--------
