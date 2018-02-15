@@ -9,7 +9,7 @@ sudo date NNDDHHMMYYYY
 # Where (N) is Month, (D)ay, (H)our, (M)inute and (Y)ear.
 ```
 
-* A time update from a server is possible with packages such as 'rdate' and 'ntp'. A time server from our lab will be soon available. Refer to this link for setup instructions if this method is desired. https://unix.stackexchange.com/questions/79112/how-do-i-set-time-and-date-from-the-internet . We think that installing an RTC battery would be best for keeping the system time in sync with the hardware time. For now, updating at boot works fine.
+* A time update from a server is possible with packages such as 'rdate' and 'ntp'. A time server from our lab will be soon available. Refer to this [link](https://unix.stackexchange.com/questions/79112/how-do-i-set-time-and-date-from-the-internet) for various methods to do this if desired. We tried using the NTPS2-1.uni-magdeburg.de server but the implementation was not stable enough. We think that installing an RTC battery would be best for keeping the system time in sync with the hardware time. For now, updating at boot works fine.
 
 ## Run the Ubuntu OS on the Odroid.
 
