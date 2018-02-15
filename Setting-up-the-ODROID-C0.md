@@ -47,6 +47,11 @@ sudo umount /dev/mmcblk0
 # setenv disableuhs "disableuhs"
 ```
 
+8. It is recommended to set up the network connection after the first boot so you are able to ssh to the board wirelessly for further setup. You could achieve this either by using an HDMI display and populating the USB ports on the board to use a mouse and keyboard or by populating the UART and connecting using one of the USB to UART probes available at our lab. Access the board with:
+```
+ssh odroid@odroid
+#password: odroid
+```
 ## Installing ROS Indigo
 
 1. To safely install ROS, the Ubuntu repositories have to be configured to allow "restricted," "universe," and "multiverse." Also, your system locale, sources.list and keys should be set up. For this, follow the instructions here: http://wiki.ros.org/indigo/Installation/UbuntuARM
