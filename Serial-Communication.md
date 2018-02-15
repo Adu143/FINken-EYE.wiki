@@ -1,6 +1,6 @@
 #### UART
 
-In the UART communication there is two devices (odroid and paparazzi) transmitting and receiving data and goes through two independent lines which are TX transmission and RX reception, figure below illustrates the communication model.
+In the UART communication there is two devices (odroid and paparazzi) transmitting and receiving data that goes through two independent lines which are TX transmission and RX reception, the figure below illustrates the communication model.
 
 ![](https://cdn.mikroe.com/blog/2016/09/uart_bus.jpg)
 
