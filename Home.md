@@ -15,13 +15,13 @@ The different vSLAM techniques and their comparison overview can be viewed in [[
 
 Paper: http://rpg.ifi.uzh.ch/docs/ICRA14_Forster.pdf
 
-## 3. FINken eYe
+## 3. FINken eYe: Description
 
 Hardware description and interfaces with FINken: [[Hardware]]
 
 Software pipeline: 
 
-## 4. Running FINken eYe
+## 4. FINken eYe: Implementation
 
 How to build on ODROID C0 [[SVO in Odroid C0]]
 
