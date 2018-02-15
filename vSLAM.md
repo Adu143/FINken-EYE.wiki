@@ -11,7 +11,8 @@ MonoSLAM is considered as a representative method in filter-based vSLAMalgorithm
 
 • Camera motion and 3D positions of feature points are estimated using EKF.
 
-#### Problem : In large environments, the size of a state vector becomes large because the number of feature points is large. In this case, it is difficult to achieve real-time computation that is cost-effective.
+#### Problem  
+In large environments, the size of a state vector becomes large because the number of feature points is large. In this case, it is difficult to achieve real-time computation that is cost-effective.
 
 ### 2. PTAM 
 In PTAM, the tracking and mapping are split into different threads and are executed in parallel. Main features of PTAM are
