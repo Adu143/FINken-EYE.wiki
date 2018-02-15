@@ -1,6 +1,6 @@
 # Running SVO on our System
 
-If you have successfully cloned the prototype card, skip to the [last section](https://github.com/Adu143/SVO/wiki/Running#run-using-our-scripts).
+If you have successfully cloned the prototype card, skip to run instructions in the [last section](https://github.com/Adu143/FINken-EYE/wiki/Running#to-run-svo-on-a-dataset).
 
 ## Install usb_cam
 
