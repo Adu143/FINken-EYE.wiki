@@ -1,4 +1,3 @@
-### 3. SVO Semi-Visual Odometry 
 
 Forster et al. proposed semi-direct VO (SVO). Although the tracking is done by feature point matching, the mapping is done by the direct method. In contrast to feature-based methods, camera motion is estimated by minimizing photometric errors surrounding feature points. 
 
