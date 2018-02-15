@@ -32,13 +32,11 @@ The Mind: [[Software Pipeline]] and interface with the ground station `nest1` an
 
 ## 4. FINken eYe: Implementation
 
-Circuit Diagram and Mounting
+Circuit Diagram and Mounting: [[Boarding FINken]]
 
-[[Setting up the ODROID C0]]
+Here you will find instructions for [[Setting up the ODROID C0]] and for [[Building SVO with ROS on ODROID C0]].
 
-[[Building SVO with ROS on ODROID C0]]
-
-[[Running]] /!\ Still Empty
+Afterwards please refer to [[Running]]. /!\ Still Empty
 
 [[Serial Communication]] Work in Progress
 
@@ -50,7 +48,7 @@ Circuit Diagram and Mounting
 
 ## 6. Conclusions, Recommendations and Future Work
 
-Please see: [[Future Work]]
+Please see: [[Findings]]
 
 [[References]] /!\ Still Empty
 
