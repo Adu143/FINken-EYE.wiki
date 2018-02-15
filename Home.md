@@ -1,50 +1,57 @@
 FINken eYe - SVO in FINken Copters
 ==================================
 
+This project implements a semi-direct monocular visual odometry pipeline on the FINken III quadcopters from the SwarmLab at Otto-von-Guericke University Magdeburg. http://www.is.ovgu.de/SwarmLab.html
+
 Refer to our [presentation slides](https://www.slideshare.net/MichaelMera/finken-eye-visual-slambased-position-estimation) for a quick summary of the project.
 
 Video demonstration: Coming soon.
 
 ## 1. Objectives
 
-To build a hardware setup on the FINken copter to acquire and process camera vision.
-Research and test existing vSLAM algorithms and use the best out of them on  the hardware. 
-Evaluate the vSLAM algorithm for pose estimation and localization of the Finken quadcopter.
-
-
-This project implements a semi-direct monocular visual odometry pipeline on FINken copters.
+* To build a hardware setup on the FINken copter to acquire and process camera vision.
+* Research and test existing vSLAM algorithms and use the best out of them on the hardware. 
+* Evaluate the vSLAM algorithm for pose estimation and localization of the Finken quadcopter.
 
 ## 2. Related Work
 
-The different vSLAM techniques and their comparison overview can be viewed in [[Background Work]]
+Brief Summary of SLAM including classification and description of algorithms: [[Background Work]]
 
-Paper: http://rpg.ifi.uzh.ch/docs/ICRA14_Forster.pdf
+Elements and Characteristics of [[vSlam]]
+
+Our selected algorithm: [[Semi Visual Odometry: The theory]]
+
+SVO common [[Notation]]
 
 ## 3. FINken eYe: Technical Details
 
-The Body: [Hardware] and interfaces with FINken.
+The Body: [[Hardware]] and interfaces with FINken.
 
-The Mind: [Software Pipeline] and interface with the ground station `nest1` and flight control.
+The Mind: [[Software Pipeline]] and interface with the ground station `nest1` and flight control.
 
 ## 4. FINken eYe: Implementation
 
-Circuit Diagram
+Circuit Diagram and Mounting
 
-[Set up Odroid
+[[Setting up the ODROID C0]]
 
-[Compiling
+[[Building SVO with ROS on ODROID C0]]
 
-[Running
+[[Running]] /!\ Still Empty
 
-[Interface with pap
+[[Serial Communication]] Work in Progress
 
 ## 5. Test Results
 
-Add some results
+[[Runtime Evaluation]] /!\ Still Empty
+
+[[Parameter Settings]] /!\ Still Empty
 
 ## 6. Conclusions, Recommendations and Future Work
 
-Please see: [Future Work]
+Please see: [[Future Work]]
+
+[[References]] /!\ Still Empty
 
 ***
 ### Disclaimer
