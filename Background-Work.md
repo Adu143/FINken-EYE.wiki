@@ -1,3 +1,9 @@
+# SLAM
+
+In robotic mapping and navigation, simultaneous localization and mapping (SLAM) is the computational problem of constructing or updating a map of an unknown environment while simultaneously keeping track of an agent's location within it.
+
+# Classification of Visual SLAM techniques
+
 There are different vSLAM algorithms based on feature extraction, direct methods and for different camera types like monocular, stereo and so on. This section describes the various methods and approaches used to achieve vSLAM. This also serves as a survey for comparision among different methods so that the user can choose based on the application he is aiming to use vSLAM in and performance requirements and compromises that he/she may have to do.
 
 ### Feature Based Methods
@@ -47,7 +53,6 @@ Forster et al. proposed semi-direct VO (SVO). Although the tracking is done by f
 
 ### Stereo vs Monocular Cameras
 By using RGB-D cameras, 3D structure of the environment with its texture information can be obtained directly. In addition, in contrast to monocular vSLAM algorithms, the scale of the coordinate system is known because 3D structure can be acquired in the metric space.
-
 
 ### Comparison Table : 
 
