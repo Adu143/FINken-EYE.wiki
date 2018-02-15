@@ -1,7 +1,9 @@
 FINken eYe - SVO in FINken Copters
-=====================
+==================================
 
-This code implements a semi-direct monocular visual odometry pipeline.
+This project implements a semi-direct monocular visual odometry pipeline on FINken copters.
+
+
 
 Paper: http://rpg.ifi.uzh.ch/docs/ICRA14_Forster.pdf
 
