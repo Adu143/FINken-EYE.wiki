@@ -1,66 +1,31 @@
 # SLAM
 
-In robotic mapping and navigation, simultaneous localization and mapping (SLAM) is the computational problem of constructing or updating a map of an unknown environment while simultaneously keeping track of an agent's location within it.
+SLAM is simultaneous localization and mapping, a method for estimating sensormotion and restructuring structure in an unknown environment. SLAM which usescameras instead of sensors is referred as vSLAM. vSLAM is a hot topic of researchin the field of computer vision, augmented reality and robotics in the recent years.To achieve full autonomy,a robot must possess the ability to explore its environmentwithout user-intervention, build a reliable map, and localize itself in the map [1].vSLAM based applications are used in 3D modelling, AR based visualization andautonomous vehicles(UAV) in robotics.
 
 # Classification of Visual SLAM techniques
 
-There are different vSLAM algorithms based on feature extraction, direct methods and for different camera types like monocular, stereo and so on. This section describes the various methods and approaches used to achieve vSLAM. This also serves as a survey for comparision among different methods so that the user can choose based on the application he is aiming to use vSLAM in and performance requirements and compromises that he/she may have to do.
+The distinctive components of vSLAM are :
+• Initialisation
+• Tracking
+• Mapping 
+• Relocalisation
+• Global map optimisation
 
-### Feature Based Methods
-#### 1. MonoSLAM 
-MonoSLAM is considered as a representative method in filter-based vSLAM algorithms. In MonoSLAM, camera motion and 3D structure of an unknown environment are simultaneously estimated using an extended Kalman filter (EKF).MonoSLAM is composed of the following components. 
-* Map initialization is done by using a known object.
-* Camera motion and 3D positions of feature points are estimated using EKF.
+    To start vSLAM, it is vital to define a certain coordinate system for camera pose estimation and 3D reconstruction in previously unknown environment.Therefore,in the initialization, the global coordinate system should first be defined, and apart of the environment is reconstructed as an initial map in the global coordinate system [2]. Followed by initialization, camera pose is estimated by continuous tracking and mapping. Tracking involves reconstructing the map in the image to estimate the camera pose of the image with respect to the map. To achieve this, 2D–3D associations between the image and the map are first made from feature matching from the image. Camera pose is then computed from the correspondences by solving the Perspective-n-Point (PnP) problem. 
 
-**Problem** : In large environments, the size of a state vector becomes large because the number of feature points is large. In this case, it is difficult to achieve real-time computation.
+The re-localization is useful when the tracking is failed due to fast camera motion or disturbances[2]. In this case, it is necessary to compute the camera pose with respect to the map again. This process is called “re-localization.” This feature addresses the’kidnapped robot’ problems usually common in robotic systems.
 
-#### 2. PTAM 
+The map generally includes accumulative estimation error according to the distance of camera movement. In order to suppress the error, the global map optimization is normally performed. In this process, the map is refined by considering the consistency of whole map information. When a map is revisited such that a starting region is 3
+captured again after some camera movement, reference information that represents the accumulative error from the beginning to the present can be computed [2]. Then,a loop constraint from the reference information is used as a constraint to suppress the error in the global optimization.
 
-In PTAM, the tracking and mapping are split into different threads and are executed in parallel. Main features of PTAM are 
+Different vSLAM algorithms employ different ways to achieve the above listed elements of the framework. And these different methods are responsible for varied performance, advantages and limitations.
 
-* Map initialization is done by the five-point algorithm.
-* Camera poses are estimated from matched feature points between map points and the input image.
-* 3D positions of feature points are estimated by triangulation, and estimated 3D positions are optimized by BA.The tracking process is recovered by a randomized tree-based searching
+#2.2 Parameters that affect vSLAM performance. 
 
-PTAM uses BA based approach which is better than EKF based approach of MonoSLAM because it can simply handle more number of points.
+There are certain parameters that when optimized give the best performance for a given environment. Having these parameters properly calibrated is very essential fora vSLAM system to get the best out of it. We list down a few parameters and take a look at their impact.•Rotation : Disparities are not captured when the pure rotational motion happens.To solve this, either different projection models should be used or 3D point representation should be changed based on the type of camera motion. This is not a problem with stereo cameras.
 
-#### 3. ORB SLAM
-Developed by Raul Mur-Artal et. al, ORB-SLAM is a real-time SLAM library for Monocular, Stereo and RGB-D cameras that computes the camera trajectory and a sparse 3D reconstruction (in the stereo and RGB-D case with true scale). It is able to detect loops and relocalize the camera in real time. In ORB-SLAM, same features are used for all tasks: tracking, mapping, relocalization  and  loop  closing. 
- 
-### Direct Methods : DTAM, LSD and SVO 
+•Map Initialisation : A wide baseline is essential for accurate estimation. There-fore markers and known objects are used sometimes to get initial camera poses based on reference objects.
 
-#### 1. DTAM 
+•Estimating intrinsic camera parameters : Camera parameters should be optimized for the environments and lighting adjustments and fed through a calibration file. Only a proper calibrated camera system can give efficient and reliable results.
 
-The tracking is done by comparing the input image with synthetic view images generated from the reconstructed map. This is simply equivalent to registration between an image and the 3D model of a map and is efficiently implemented on GPU in DTAM. DTAM is composed of the following three components.
-
-* Map initialization is done by the stereo measurement.
-* Camera motion is estimated by synthetic view generation from the reconstructed map.
-* Depth information is estimated for every pixels by using multi-baseline stereo, and then, it is optimized by considering space continuity.
-
-#### 2. LSD 
-
-In this method, reconstruction targets are limited to areas which have intensity gradient compared to DTAM which reconstructs full areas. This means that it ignores textureless areas because it is difficult to estimate accurate depth information from images. In the mapping, random values are first set as initial depth values for each pixels, and then, these values are optimized based on photometric consistency. Since this method does not consider the geometric consistency of the whole map, this method is called visual odometry.
-
-LSD-SLAM is composed of the following four components.
-
-* Random values are set as an initial depth value for each pixel.
-* Camera motion is estimated by synthetic view generation from the reconstructed map.
-* Reconstructed areas are limited to high-intensity gradient areas.
-* 7 DoF pose-graph optimization is employed to obtain geometrically consistent map.
-
-### 3. SVO 
-Forster et al. proposed semi-direct VO (SVO). Although the tracking is done by feature point matching, the mapping is done by the direct method. In contrast to feature-based methods, camera motion is estimated by minimizing photometric errors surrounding feature points. 
-
-### Stereo vs Monocular Cameras
-By using RGB-D cameras, 3D structure of the environment with its texture information can be obtained directly. In addition, in contrast to monocular vSLAM algorithms, the scale of the coordinate system is known because 3D structure can be acquired in the metric space.
-
-### Comparison Table : 
-
-
-### Parameters that affect performance :
-
-* Rotation 
-* Map Initialisation
-* Estimating intrinsic camera parameters
-* Rolling shutter distortion
-* Scale Ambiguity
+•Rolling shutter distortion : An interpolation based approach is used to measurethe rolling shutter camera pose. Commercial cameras use rolling shutter since it is cheap but might cause distortion.•Scale Ambiguity : Monocular cameras may have the demerit of scale measurement errors which is not found with stereo cameras. Direct method vSLAMs often negate the effects of irregular scaling of monocular cameras.
