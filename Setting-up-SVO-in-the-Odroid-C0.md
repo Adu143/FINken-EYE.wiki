@@ -81,6 +81,8 @@ You can check if it is activated by using `htop`. The swap can be turned off aft
 
 ## Building SVO
 
+### Getting Packages and Dependencies
+
 To build SVO we require two different workspaces, one for plain 'Cmake' projects `Sophus`, `Fast` and optionally `g2o` (which we do not use) and one for 'catkin_make' projects `rpg_vikit` and `rpg_svo`. Make sure to clone in the right folder. 
 
 * For the full instructions and to read the author's papers. please refer to https://github.com/uzh-rpg/rpg_svo
@@ -159,7 +161,20 @@ If you installed g2o in `$HOME/installdir`, you can tell find_package by setting
 
     export G2O_ROOT=$HOME/installdir
 
-Finally, build. Make sure the `swap` is on.
+### Building the `catkin_workspace`
 
-    catkin_make
+For this build to work on our system, we need to take the following four aspects into account:
+
+1. Make sure the `swap` is on. 
+2. The ODROID's processor is ARM® Cortex®-A5, so type:
+
+`export ARM_ARCHITECTURE=1`
+
+3. It works best when it is build on only one thread using flag `-j1`.
+
+4. `cmake` has to be forced to run again after changes are made to it. The final line to build would be:
+
+`catkin_make -j1 --force-cmake`
+
+NOTE: The processor and RAM chips will get hot. It is recommended to compile using a stable power source as opposed to a battery and if possible use a fan to cool the system down.
     
