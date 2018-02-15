@@ -75,4 +75,4 @@ This project is based on the great `rpg_svo` developed by Forster et. al and we 
 We thank Dr. Christoph Steup and Prof. Dr. Sanaz Mostaghim for all the advise and support, it was key to the successful completion of our project. We also thank all the staff in the SwarmLab for precisely setting up the equipment and materials required for our work.
 
 ---For any questions or comments: michael at meracontractors dot com or throught the repository---
-![finkensito](https://scontent-nrt1-1.xx.fbcdn.net/v/t31.0-8/27982744_10156280688995625_8998618263424063520_o.jpg?oh=d8055e04a2d495d8d5d1e8571e712351&oe=5B23C5EE)
+![finkensito](https://scontent-nrt1-1.xx.fbcdn.net/v/t1.0-9/27973788_10156280732990625_1335094655292425729_n.jpg?oh=b035b4f3556601ede6245dc7f3395e71&oe=5B13C150)
