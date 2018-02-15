@@ -1,7 +1,7 @@
-FINken eYe - SVO in FINken Copters
+FINken eYe - SVO onboard the FINken Copters
 ==================================
 
-This project implements a semi-direct monocular visual odometry pipeline on the FINken copters from the [SwarmLab](http://www.is.ovgu.de/SwarmLab.html) at The Otto-von-Guericke University Magdeburg.
+This project implements a semi-direct monocular visual odometry pipeline onboard the FINken copters from the [SwarmLab](http://www.is.ovgu.de/SwarmLab.html) at The Otto-von-Guericke University Magdeburg.
 
 Refer to our [presentation slides](https://www.slideshare.net/MichaelMera/finken-eye-visual-slambased-position-estimation) for a quick summary of the project.
 
