@@ -1,7 +1,7 @@
 FINken eYe - SVO in FINken Copters
 ==================================
 
-Refer to our presentation slides for a quick summary of the project: https://www.slideshare.net/MichaelMera/finken-eye-visual-slambased-position-estimation
+Refer to our [presentation slides](https://www.slideshare.net/MichaelMera/finken-eye-visual-slambased-position-estimation) for a quick summary of the project.
 
 Video demonstration: Coming soon.
 
@@ -11,19 +11,26 @@ This project implements a semi-direct monocular visual odometry pipeline on FINk
 
 ## 2. Related Work
 
-Paper: http://rpg.ifi.uzh.ch/docs/ICRA14_Forster.pdf
-
 The different vSLAM techniques and their comparison overview can be viewed in [[Background Work]]
+
+Paper: http://rpg.ifi.uzh.ch/docs/ICRA14_Forster.pdf
 
 ## 3. FINken eYe
 
-Hardware description and interfaces with FINken [[Hardware]]
+Hardware description and interfaces with FINken: [[Hardware]]
 
-How to build on ODROID C0 [[SVO in Odroid C0]]
+Software pipeline: 
 
 ## 4. Running FINken eYe
 
+How to build on ODROID C0 [[SVO in Odroid C0]]
+
 ## 5. Conclusions, Recommendations and Future Work
+
+Please see: []
+
+***
+
 
 ### Disclaimer
 
