@@ -1,22 +1,22 @@
 # Setting up the Odroid for SVO
 
-To run SVO, we use ROS Indigo on Ubuntu 14.04. For compiling, a swap file or partition of at least 100 MB is essential. Following are detailed steps to set this up. If you have this setup already, you can skip to the compiling section.
+To run SVO, we use ROS Indigo on Ubuntu 14.04. For building, a swap file or partition of at least 100 MB is essential. Following are detailed steps to set this up. If you have this setup already, you can skip to the 'Building SVO' section.
 
-IMPORTANT: The ODROID for now is running with no RTC battery, which means the current date and time will not be up-to-date after disconnecting the system from the power source. This could cause some issues specially when connecting to the internet and local network. To fix this, update the current time after boot with:
+IMPORTANT: The ODROID for now is running with no RTC battery, which means the current date and time will not be up-to-date after disconnecting the system from the power source. This could cause some issues especially when connecting to the internet and local network. To fix this, update the current time after boot with:
 
 ```
 sudo date NNDDHHMMYYYY
 # Where (N) is Month, (D)ay, (H)our, (M)inute and (Y)ear.
 ```
-* A time update from a server is possible with packages such as rdate and ntp. A time server from our lab will be soon available. Refer to this link for setup instructions if this method is desired. https://unix.stackexchange.com/questions/79112/how-do-i-set-time-and-date-from-the-internet . We think that installing an RTC battery would be best for keeping the system time in sync with the hardware time. For now, updating at boot works fine.
+* A time update from a server is possible with packages such as 'rdate' and 'ntp'. A time server from our lab will be soon available. Refer to this link for setup instructions if this method is desired. https://unix.stackexchange.com/questions/79112/how-do-i-set-time-and-date-from-the-internet . We think that installing an RTC battery would be best for keeping the system time in sync with the hardware time. For now, updating at boot works fine.
 
 ## Run the Ubuntu OS on the Odroid.
 
 1. Choose an OS image: The Odroid C0 works best with the Ubuntu image recommended by the manufacturer for ODROID C1. From http://de.eu.odroid.in/ubuntu_14.04lts/ download the image "ubuntu-14.04.3lts-lubuntu-odroid-c1-20151020.img.xz"
 
-1.  You can check the integrity of the file by generating a md5sum value with md5sum command in Linux. Compare this value with the content in the file with extension .md5sum available on the image download link.
+2.  You can check the integrity of the file by generating a md5sum value with md5sum command in Linux. Compare this value with the content in the file with extension .md5sum available on the image download link.
 
-1. Uncompress the .xz file: For Linux, **unxz** is recommended since other tools could damage the binary data.
+3. Uncompress the .xz file: For Linux, **unxz** is recommended since other tools could damage the binary data.
 
 4. Choose the storage media: The Odroid can use eMMC or MicroSD. We use a MicroSD. A complete compatibility list is still not available, but we have successfully tried Kingston(tm) Class 10 UHS-1, and Samsung (tm) EVO UHS-1 cards. Also, Sandisk(tm) is recommended by the manufacturer. 
 
@@ -61,16 +61,17 @@ sudo apt-get install ros-indigo-ros-base
 
 The RAM memory available on the ODROID is not enough to compile the packages necessary to run SVO. For us, the building would always stop at 98%, which was the time of compiling Vikit (Vision-Kit), a necessary dependency. Fixing this is as easy as creating a Swap file with at least 100 MB, as follows:
 ```
-sudo dd if=/dev/zero of=swap bs 1024 count 100000
-sudo mkswap /swap
+sudo dd if=/dev/zero of=~/swap bs=1024 count=100000
+sudo mkswap ~/swap
+#You will get a UUID number. Copy this ID and paste it on the next file
+#in this format: UUID=824bfe4f-72f4-4a77-80c5-0f365b1913b1 none            swap    sw              0       0
+#replacing with your UUID.
+#This helps for a more robust way to name devices which will persist after shutdown.
 sudo vim /etc/fstab
-sudo swapon /swap
+sudo swapon ~/swap
 ```
-You can check if it is activated by using 'htop'. The swap can be turned off afterwards using 'swapoff'. Running SVO does not make much use of it.
+You can check if it is activated by using 'htop'. The swap can be turned off after building using 'swapoff'. Running SVO does not make much use of it.
 
+##Building SVO
 
-
-
-
-
-
+TO build SVO we require two different workspaces, one for 'catkin_make' and one for pure 'make'. The following dependencies are required: 
