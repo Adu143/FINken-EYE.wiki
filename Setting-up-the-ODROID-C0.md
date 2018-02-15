@@ -68,7 +68,7 @@ The RAM memory available on the ODROID is not enough to compile the packages nec
 sudo dd if=/dev/zero of=~/swap bs=1024 count=100000
 sudo mkswap ~/swap
 
-#A UUID will be displayed. Copy it and paste it on a new line on the 'fstab' accessed on the next
+#A UUID will be displayed. Copy and paste it on a new line on the 'fstab' accessed later
 #in this format: UUID=824bfe4f-72f4-4a77-80c5-0f365b1913b1 none            swap    sw              0       0
 #replacing with your UUID.
 #This helps for a more robust way to name devices which will persist after shutdown.
