@@ -42,7 +42,7 @@ Copy or clone all the `.launch` files, except the ones for usb_cam, from [script
 
 We have written scripts for the different situations in which SVO could be used in our setup for both the ODROID and the ground station. Their function is to export and start the ROS core and to run the different packages and nodes needed. Look into them to better understand what needs to run for SVO to work.
 
-On the ODROID, Copy or clone all the `SvoLiveSvo.sh`, SvoSet.sh and SvoDatasetRun.sh in [script-config-launch](https://github.com/Adu143/SVO/tree/master/script-config-launch) to the home directory. To navigate there:
+On the ODROID, Copy or clone all the `SvoLiveSvo.sh`, `SvoSet.sh` and `SvoDatasetRun.sh` in [script-config-launch](https://github.com/Adu143/SVO/tree/master/script-config-launch) to the home directory. To navigate there:
 
 `cd ~`
 
