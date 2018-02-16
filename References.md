@@ -29,4 +29,4 @@
 
 15. https://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Tarrio_Realtime_Edge-Based_Visual_ICCV_2015_paper.pdf
 
-
+16. D. Nister. An efficient solution to the five-point relative pose problem. IEEE Trans. Pattern Anal. MachineIntell., 26(6):756–777, 2004
