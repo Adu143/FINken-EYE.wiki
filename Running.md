@@ -20,7 +20,7 @@ There are two types of files which can be changed to modify SVO's high-level beh
 
 ### Configuration files
 
-The configuration `.ymal` files are located in `svo_ros/param`. There are two types:
+The configuration `.yaml` files are located in `svo_ros/param`. There are two types:
 
 * `vo_fast` and `vo_accurate` give detection parameters to SVO which define two modes with these names.
 
@@ -42,25 +42,27 @@ Copy or clone all the `.launch` files, except the ones for usb_cam, from [script
 
 We have written scripts for the different situations in which SVO could be used in our setup for both the ODROID and the ground station. Their function is to export and start the ROS core and to run the different packages and nodes needed. Look into them to better understand what needs to run for SVO to work.
 
-Copy or clone all the `.bash` files starting with '????' from [script-config-launch](https://github.com/Adu143/SVO/tree/master/script-config-launch) to the home directory. To navigate there:
+On the ODROID, Copy or clone all the `SvoLiveSvo.sh`, SvoSet.sh and SvoDatasetRun.sh in [script-config-launch](https://github.com/Adu143/SVO/tree/master/script-config-launch) to the home directory. To navigate there:
 
 `cd ~`
 
-On the ground station copy or clone the Scripts starting with ' ???'.
+On the ground station copy or clone the Scripts starting with 'SvoSetupClient.sh'.
 
 ### To run SVO on a dataset:
 
+Make sure to set the proper IPs or hostnames in the scripts. Refer comments inside the scripts
+
 1. Download this example dataset: rpg.ifi.uzh.ch/datasets/airground_rig_s3_2013-03-18_21-38-48.bag
 
-2. On the ODROID: Run this script `./SVO_bag.bash ??`
+2. On the ODROID: Run this script `./SvoDatasetRun.sh`
 
-3. On the `nest1`: Run `./ ??` visualize the results in `rviz`. Run `./ ??` to open `rqt`.
+3. On the `nest1`: Run `./SvoSetupClient.sh` to visualize the results in `RViz`. Run `rqt` to open `rqt` (not needed usually)
 
 ### To run SVO on live camera:
 
-1. On the ODROID: Run this script `./SVO_live.bash ??`
+1. On the ODROID: Run this script `./SvoLiveSvo.sh`
 
-2. On the `nest1`: Run `./ ??` visualize the results in `rviz`. Run `./ ??` to open `rqt`.
+2. On the `nest1`: Run `./SvoSetupClient.sh` visualize the results in `rviz`. 
 
 ### Remarks at Runtime
 
