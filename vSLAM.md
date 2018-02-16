@@ -59,7 +59,7 @@ This is the most accurate SLAM algorithm based on direct method but for the odro
 
 ### SVO
 
-Explained in 
+Explained in [Semi Direct Visual Odometry](https://github.com/Adu143/FINken-EYE/wiki/Semi-Direct-Visual-Odometry:-The-Theory)
 
 ### Stereo vs Monocular Cameras 
 
