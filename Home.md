@@ -37,17 +37,19 @@ Here you will find instructions for [[Setting up the ODROID C0]] and for [[Build
 
 Afterwards please refer to [[Running SVO]].  
 
-[[Serial Communication]] Work in Progress /!\ What is written is not related to our project /!\ 
+[[Serial Communication]]
 
-## 5. Test Results
+## 5. Results of the Runs
 
-[[Runtime Evaluation]] 
+After experiment analisys: [[Runtime Evaluation]] 
+
+Examined at runtime [Over the Bayesian Recusrsion](https://github.com/Adu143/FINken-EYE/wiki/Semi-Direct-Visual-Odometry:-The-Theory#visual-odometry)
 
 ## 6. Conclusions, Recommendations and Future Work
 
 Please see: [[Findings]]
 
-[[References]] 
+Helpfull Resources: [[References]] 
 
 ***
 ### Acknowledgements
