@@ -24,7 +24,7 @@ Direct methods often suffer from low computational speed and consistency problem
 
 3. Mapping new features too ld landmark called loop closures.
 
-![SVO Algorithm flowchart](https://image.slidesharecdn.com/finken-eyesvoslaminfinken-180215103829/95/finken-eye-visual-slambased-position-estimation-8-638.jpg?cb=1518692477)
+![SVO Algorithm flowchart](https://i.imgur.com/XOdKPcO.jpg)
 
 
 Figure Explaination : The approach involves parallel threads for motion tracking and mapping. Motion tracking is divided into 3 steps : Sparse image alignment, relaxation and refinement.Sparse image alignment calculates the intensity difference of features that is related to the location of same 3D points. The next step relaxes the geometric constraint to get sub-pixel feature correspondence. The reprojection error is fine tuned by bundle adjustment. New depth filters are taken when a new keyframe is selected. When the filter’s uncertainty is very small, a new 3D point is put into the map and used for motion tracking estimation.
