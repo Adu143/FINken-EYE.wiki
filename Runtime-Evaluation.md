@@ -12,6 +12,8 @@ We list down a few parameters and take a look at their impact.
 
 • **Rolling shutter distortion** : An interpolation based approach is used to measurethe rolling shutter camera pose. Commercial cameras use rolling shutter since it is cheap but might cause distortion.•Scale Ambiguity : Monocular cameras may have the demerit of scale measurement errors which is not found with stereo cameras. Direct method vSLAMs often negate the effects of irregular scaling of monocular cameras.
 
+![Screen Capture of SVO on RViz](https://i.imgur.com/KeptYYM.jpg)
+
 We evaluated SVO against other vSLAM algorithms based on 3 main parameters
 
 1. Efficiency : Since there is no feature extraction, SVO extracts features only from selected keyframes on a parallel thread. Therefore it results in High Frame rate and thereby better performance. Sparse Image Alignment algorithm reduces the computation time significantly. Once extracted, a direct method is used to track features from frame to frame with sub-pixel precision. Apart from well localized corner features, the proposed approach allows tracking any pixel with non-zero intensity gradient.
