@@ -6,7 +6,7 @@ This project implements a semi-direct monocular visual odometry pipeline onboard
 
 Refer to our [presentation slides](https://www.slideshare.net/MichaelMera/finken-eye-visual-slambased-position-estimation) for a quick summary of the project.
 
-Video demonstration: Coming soon.
+Video demonstration: https://www.youtube.com/watch?v=2zl-lPfJE_o
 
 ## 1. Objectives
 
