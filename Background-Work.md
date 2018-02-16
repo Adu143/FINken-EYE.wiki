@@ -22,6 +22,8 @@ The re-localization is useful when the tracking is failed due to fast camera mot
 The map generally includes accumulative estimation error according to the distance of camera movement. In order to suppress the error, the global map optimization is normally performed. In this process, the map is refined by considering the consistency of whole map information. When a map is revisited such that a starting region is 3
 captured again after some camera movement, reference information that represents the accumulative error from the beginning to the present can be computed [2]. Then,a loop constraint from the reference information is used as a constraint to suppress the error in the global optimization.
 
+VSLAM Components [https://image.slidesharecdn.com/finken-eyesvoslaminfinken-180215103829/95/finken-eye-visual-slambased-position-estimation-5-638.jpg?cb=1518692477]
+
 Different vSLAM algorithms employ different ways to achieve the above listed elements of the framework. And these different methods are responsible for varied performance, advantages and limitations.
 
 There are different vSLAM algorithms based on feature extraction, direct methods and for different camera types like monocular, stereo and so on. This section describes the various methods and approaches used to achieve vSLAM. This also serves as a survey for comparision among different methods so that the user can choose based on the application he is aiming to use vSLAM in and performance requirements and compromises that he/she may have to do.
