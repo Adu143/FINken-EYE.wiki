@@ -18,8 +18,6 @@ Video demonstration: Coming soon.
 
 Brief Summary of SLAM including classification and description of algorithms: [[Background Work]]
 
-Elements and Characteristics of [[vSlam]]
-
 Our selected algorithm: [[Semi-Direct Visual Odometry: The Theory]]
 
 SVO common [[Notation]]
