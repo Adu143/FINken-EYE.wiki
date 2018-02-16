@@ -46,7 +46,7 @@ On the ODROID, Copy or clone all the `SvoLiveSvo.sh`, `SvoSet.sh` and `SvoDatase
 
 `cd ~`
 
-On the ground station copy or clone the Scripts starting with 'SvoSetupClient.sh'.
+On the ground station copy or clone the Scripts starting with 'SvoSetupClient.sh'. Copy `working-svo.rviz` the rviz config file.
 
 ### To run SVO on a dataset:
 
