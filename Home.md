@@ -34,23 +34,19 @@ Wiring and Mounting: [[Boarding FINken]]
 
 Here you will find instructions for [[Setting up the ODROID C0]] and for [[Building SVO with ROS on ODROID C0]].
 
-Afterwards please refer to [[Running]]. /!\ Just complete the file names, replace the ??? /!\ 
+Afterwards please refer to [[Running SVO]].  
 
 [[Serial Communication]] Work in Progress /!\ What is written is not related to our project /!\ 
 
 ## 5. Test Results
 
-[[Runtime Evaluation]] /!\ Still Empty /!\ 
-
-[[Parameter Settings]] /!\ Still Empty /!\ 
-
-[[Answer to Christoph's question]] /!\ Still Empty /!\
+[[Runtime Evaluation]] 
 
 ## 6. Conclusions, Recommendations and Future Work
 
 Please see: [[Findings]]
 
-[[References]] /!\ Still Empty /!\ 
+[[References]] 
 
 ***
 ### Acknowledgements
