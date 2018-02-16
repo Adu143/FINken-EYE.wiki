@@ -57,7 +57,7 @@ In this method, reconstruction targets are limited to areas which have intensity
 
 This is the most accurate SLAM algorithm based on direct method but for the odroid hardware, this algorithm was a heavy baggage both in terms of compilation and real time runs. However,on the laptops LSD-SLAM worked better and proved to be more reliable and consistent for RGB dataset.
 
-### SVO
+### 3 SVO
 
 Explained in [Semi Direct Visual Odometry](https://github.com/Adu143/FINken-EYE/wiki/Semi-Direct-Visual-Odometry:-The-Theory)
 
