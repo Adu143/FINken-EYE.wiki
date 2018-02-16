@@ -5,6 +5,7 @@ SLAM is simultaneous localization and mapping, a method for estimating sensormot
 # Classification of Visual SLAM techniques
 
 The distinctive components of vSLAM are :
+
 • Initialisation
 
 • Tracking
