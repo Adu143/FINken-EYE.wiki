@@ -28,4 +28,8 @@ Figure Explaination : The approach involves parallel threads for motion tracking
 
 The algorithm is bootstrapped to obtain the pose of the first two keyframes and the initial map using the 5-point relative pose algorithm from (D. Nister. An efficient solution to the five-point relative pose problem. IEEE Trans. Pattern Anal. MachineIntell., 26(6):756–777, 2004) 
 
-A patch size of 4×4 pixels is used for sparse image alignment and the estimation is stopped after convergence for 3 levels which is good enough and also saves processing time. 
+A patch size of 4×4 pixels is used for sparse image alignment and the estimation is stopped after convergence for 3 levels which is good enough and also saves processing time. Sparse image alignment algorithm is used to estimate frame to frame motion by minimizing the photometric error of features lying on corners and edges. A robust recursive Bayesian depth estimation is used to calculate the corresponding 3D points. 
+
+While the depth at sparse feature locations in the image is assumed, the mapping thread estimates this depth for
+newly detected features. Therefore, we assume that the camera poses are known from the motion estimation thread.
+The depth at a single pixel is estimated from multiple observations by means of a recursive Bayesian depth filter. New depth filters are initialized at intensity corners and along gradient edges when the number of tracked features falls below some threshold and, therefore, a keyframe is selected. Every depth filter is associated to a reference keyframe r, where the initial depth uncertainty is initialized with a large value. 
