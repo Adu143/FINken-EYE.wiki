@@ -1,4 +1,4 @@
-## Getting Packages and Dependencies
+## Getting Packages and Dependencies 
 
 To build SVO we require two different workspaces, one for plain 'Cmake' projects `Sophus`, `Fast` and optionally `g2o` (which we do not use) and one for 'catkin_make' projects `rpg_vikit` and `rpg_svo`. Make sure to clone in the right folder. 
 
